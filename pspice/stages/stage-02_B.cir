@@ -1,0 +1,24 @@
+* stage-02_B.sch
+
+* Schematics Version 9.2
+* Fri Sep 01 01:49:31 2023
+
+
+.PARAM         x=50k 
+
+** Analysis setup **
+.DC LIN TEMP -150 400 1 
++ LIN PARAM x 10k 100k 10k 
+.OP 
+
+
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini:
+.lib "nom.lib"
+
+.INC "stage-02_B.net"
+
+
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+
+
+.END

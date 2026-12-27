@@ -1,0 +1,9 @@
+* Schematics Netlist *
+
+
+
+R_R1         n $N_0001  100k  
+X_U1         0 $N_0001 p n diode uA741
+V_V3         p 0 10
+V_V4         0 n 10
+D_D1         diode $N_0001 D1N4148 

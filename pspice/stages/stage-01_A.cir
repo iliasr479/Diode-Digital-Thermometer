@@ -1,0 +1,22 @@
+* stage-01_A.sch
+
+* Schematics Version 9.2
+* Thu Aug 31 14:04:48 2023
+
+
+
+** Analysis setup **
+.DC LIN TEMP -100 400 5 
+.OP 
+
+
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini:
+.lib "nom.lib"
+
+.INC "stage-01_A.net"
+
+
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+
+
+.END

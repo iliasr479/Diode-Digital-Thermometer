@@ -1,0 +1,14 @@
+* Schematics Netlist *
+
+
+
+X_U1         0 $N_0001 p n diode uA741
+D_D1         diode $N_0001 D1N4148 
+X_U2         0 $N_0004 p n output uA741
+R_R3         diode $N_0004  10k  
+R_R1         n $N_0001  100k  
+V_V3         p 0 10
+V_V4         0 n 10
+V_VDC         0 $N_0007 5
+R_RV1         $N_0007 $N_0004  52k  
+R_RV2         $N_0004 output  71k  
